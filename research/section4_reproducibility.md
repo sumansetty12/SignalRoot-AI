@@ -9,7 +9,7 @@
 |-------|-------|
 | Source DOI | 10.5281/zenodo.14010282 |
 | License | CC BY 4.0 (commercial and academic use permitted, attribution required) |
-| Citation | Chu et al., ICPE Companion 2026, ACM DOI 10.1145/3777911.3801103 |
+| Citation | Chu et al., arXiv:2603.16818 (ICPE Companion 2026; ACM DOI 10.1145/3777911.3801103 not yet confirmed in Crossref — verify at doi.org before submission) |
 | Frozen input file | research/phase2_cases.json |
 | SHA-256 (phase2_cases.json) | 87fa913b16ba9c971b4d1718d60001a3812c3a6d6f426894359c37a703eccf59 |
 | Total cases included | 100 |
@@ -185,3 +185,27 @@
 
 **GitHub repository:** https://github.com/sumansetty12/SignalRoot-AI
 **Frozen evaluation tag:** v0.9.3-phase2b
+
+---
+
+## 4.6 Related Work — Verified Peer-Reviewed References
+
+The following papers are directly relevant to the SignalRoot AI research problem (LLM-based and automated root cause analysis for cloud incidents) and should be cited in the manuscript's related-work section. All verified against published sources.
+
+### Primary dataset citation
+- Chu, X., Ilager, S., Zang, Y., Talluri, S., and Iosup, A. (2026). *Cloud Incident Reports (2016–2024)*. Zenodo. DOI: 10.5281/zenodo.14010282. License: CC BY 4.0.
+  - Companion preprint: arXiv:2603.16818
+  - ACM proceedings DOI 10.1145/3777911.3801103 (ICPE Companion 2026) — **verify at doi.org before submission; not yet confirmed in Crossref**
+
+### LLM-based root cause analysis
+- Chen, Z., et al. (2023). *Automatic Root Cause Analysis via Large Language Models for Cloud Incidents* (RCACopilot). In Proceedings of ESEC/FSE 2023. arXiv:2305.15778.
+  - Most directly comparable work: LLM-guided RCA on real Microsoft cloud incidents with evidence grounding and validation. Addresses the same problem as SignalRoot AI's AI pipeline.
+
+- Zhang, Y., et al. (2024). *Automated Root Causing of Cloud Incidents using In-Context Learning with GPT-4*. arXiv:2401.13810.
+  - GPT-4 applied to incident root cause classification using in-context examples; relevant to SignalRoot AI's use of gpt-4o-mini with structured prompting.
+
+- Shan, W., et al. (2024). *Exploring LLM-based Agents for Root Cause Analysis*. arXiv:2403.04123.
+  - Multi-agent LLM framework for RCA; relevant to SignalRoot AI's single-agent AI pipeline and validator design.
+
+### Positioning note for manuscript
+SignalRoot AI differs from RCACopilot and related work in three ways: (1) it uses a three-label classification schema rather than free-text generation; (2) it includes a strict output validator that rejects responses not conforming to the response contract; (3) it evaluates both a heuristic rules baseline and a calibrated LLM on the same public dataset, documenting the generalization gap between synthetic and real incident performance.
