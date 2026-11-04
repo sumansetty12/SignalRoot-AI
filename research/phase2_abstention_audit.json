@@ -1,17 +1,31 @@
 {
   "source_report": "phase2_report_ai.json",
   "total_cases": 100,
+  "overall_correct": 8,
   "abstention_breakdown": {
     "validator_rejections": 79,
-    "validator_rejection_reason": "Abstention must not claim supporting cause evidence.",
-    "validator_rejection_interpretation": "Model returned diagnosis=Insufficient evidence but also cited supporting_evidence_ids. Validator rule correctly rejects this contradiction. The model identified signals but could not commit to a label.",
+    "validator_rejection_sole_rule": "Abstention must not claim supporting cause evidence.",
+    "validator_rejections_accidentally_correct": 6,
+    "validator_rejections_incorrect": 73,
     "genuine_model_abstentions": 21,
-    "genuine_abstentions_correct": 8,
-    "genuine_abstentions_incorrect": 13,
+    "genuine_abstentions_correct": 2,
+    "genuine_abstentions_incorrect": 19,
     "provider_errors": 0
   },
-  "key_finding": "79 of 100 abstentions were validator rejections caused by an internal contradiction in model output: the model cited evidence while choosing Insufficient evidence. This is the same failure mode as v0.9.1 on synthetic data, but triggered by a different validator rule. The v0.9.2 calibration fix resolved the synthetic-data version but did not transfer to real incident vocabulary.",
-  "implication_for_paper": "The 0% coverage result does not mean the model saw no relevant signals. It saw signals in 79 cases but could not map them confidently to a diagnosis label. The validator rule is logically correct. The underlying problem is that real incident descriptions use service-specific language that does not map clearly to SignalRoot's three generic labels.",
-  "no_rerun_needed": true,
-  "reasoning": "The saved report contains sufficient information to distinguish validator rejections from genuine abstentions. The explanation field records 'Model output rejected: Abstention must not claim supporting cause evidence.' for all 79 validator-forced cases. A diagnostic rerun would not change the Phase 2B result and is not needed for the paper."
+  "accuracy_decomposed": {
+    "correct_from_validator_fallback": 6,
+    "correct_from_genuine_abstention": 2,
+    "total_correct": 8,
+    "note": "All 8 correct predictions were abstentions. Zero cases received a specific positive diagnosis."
+  },
+  "single_rejection_rule_confirmed": true,
+  "rejection_rule_explanation": "All 79 validator rejections were triggered by one rule only. The model returned diagnosis=Insufficient evidence while also populating supporting_evidence_ids. The validator rule prohibits this combination: an abstaining response must not cite supporting cause evidence. This is a response-contract incompatibility, not a provider failure.",
+  "key_finding": "79 of 100 abstentions were validator rejections. The model identified signals in those cases but could not commit to a specific diagnosis label, producing an internally contradictory output. The validator correctly rejected it. This does not prove the 79 responses contained enough information for a correct diagnosis, nor that the validator rule is itself optimal.",
+  "correction_note": "Earlier audit file recorded genuine_abstentions_correct=8 and genuine_abstentions_incorrect=13. Those figures incorrectly included 6 validator-rejected cases whose expected label happened to be Insufficient evidence. Corrected values: genuine_abstentions_correct=2, genuine_abstentions_incorrect=19.",
+  "paper_table_values": {
+    "Validator fallback": 79,
+    "Model-level abstention, expected insufficient evidence (correct)": 2,
+    "Model-level abstention, expected specific diagnosis (incorrect)": 19,
+    "Provider failure": 0
+  }
 }
