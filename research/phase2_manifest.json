@@ -1,0 +1,16 @@
+{
+  "sha256_cases_json": "87fa913b16ba9c971b4d1718d60001a3812c3a6d6f426894359c37a703eccf59",
+  "total_cases": 100,
+  "excluded_cases": 136,
+  "label_mapping": {
+    "DEPLOY": "Deployment regression",
+    "CONFIG": "Deployment regression",
+    "EXTERNAL": "Dependency or database degradation",
+    "OVERLOAD": "Dependency or database degradation",
+    "MAINTAIN": "Insufficient evidence"
+  },
+  "source_doi": "10.5281/zenodo.14010282",
+  "source_license": "CC BY 4.0",
+  "citation": "Chu et al., ICPE Companion 2026, ACM DOI 10.1145/3777911.3801103",
+  "note": "Evidence-only inputs. Ground truth in phase2_ground_truth.json \u2014 open only after evaluation."
+}

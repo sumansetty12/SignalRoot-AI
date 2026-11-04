@@ -1,0 +1,2564 @@
+[
+  {
+    "id": "p2-azure-001",
+    "summary": "Azure Cognitive Services incident at UNKNOWN starting 20210721T03:00:00",
+    "signals": [
+      {
+        "timestamp": "20210721T03:00:00",
+        "source": "Azure Cognitive Services",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20210721T03:00:00",
+        "source": "Azure Cognitive Services",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20210721T03:00:00",
+        "source": "Azure Cognitive Services",
+        "name": "Observed user symptom",
+        "value": "customers using Cognitive Services may have experienced difficulties connecting to resources. Impacted customers may have experienced timeouts or 401 authorization errors.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-002",
+    "summary": "Azure Resource Manager incident at UNKNOWN starting 20201019T19:07:00",
+    "signals": [
+      {
+        "timestamp": "20201019T19:07:00",
+        "source": "Azure Resource Manager",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20201019T19:07:00",
+        "source": "Azure Resource Manager",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using resources that leverage Azure Resource Manager (ARM) may have received intermittent errors while accessing or performing service management operations - such as create, update, delete - for multiple resources from the Azure portal or when using CLI.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-003",
+    "summary": "Azure Resource Manager incident at Azure US starting 20240927T14:47:00",
+    "signals": [
+      {
+        "timestamp": "20240927T14:47:00",
+        "source": "Azure Resource Manager",
+        "name": "Anomalous behaviour",
+        "value": "others",
+        "note": "location: Azure US"
+      },
+      {
+        "timestamp": "20240927T14:47:00",
+        "source": "Azure Resource Manager",
+        "name": "Observed user symptom",
+        "value": "Impacted customers may have experienced issues attempting control plane operations including create, update and delete operations on resources in the Azure Gov cloud",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-004",
+    "summary": "Azure SQL Database incident at Japan East starting 20200701T09:24:00",
+    "signals": [
+      {
+        "timestamp": "20200701T09:24:00",
+        "source": "Azure SQL Database",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Japan East"
+      },
+      {
+        "timestamp": "20200701T09:24:00",
+        "source": "Azure SQL Database",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: Japan East"
+      },
+      {
+        "timestamp": "20200701T09:24:00",
+        "source": "Azure SQL Database",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using Azure SQL Database, Azure SQL Data Warehouse/Synapse Analytics, Azure Database for MySQL, Azure Database for PostgreSQL, and Azure Database for MariaDB in Japan East may have experienced service connection failures or possible timeouts.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-005",
+    "summary": "Azure Cosmos DB incident at North Europe starting 20220907T09:50:00",
+    "signals": [
+      {
+        "timestamp": "20220907T09:50:00",
+        "source": "Azure Cosmos DB",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: North Europe"
+      },
+      {
+        "timestamp": "20220907T09:50:00",
+        "source": "Azure Cosmos DB",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: North Europe"
+      },
+      {
+        "timestamp": "20220907T09:50:00",
+        "source": "Azure Cosmos DB",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: North Europe"
+      },
+      {
+        "timestamp": "20220907T09:50:00",
+        "source": "Azure Cosmos DB",
+        "name": "Observed user symptom",
+        "value": "Connections to Cosmos DB accounts in this region may have resulted in an error or timeout.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-006",
+    "summary": "Azure Cognitive Services incident at UNKNOWN starting 20210721T07:00:00",
+    "signals": [
+      {
+        "timestamp": "20210721T07:00:00",
+        "source": "Azure Cognitive Services",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20210721T07:00:00",
+        "source": "Azure Cognitive Services",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20210721T07:00:00",
+        "source": "Azure Cognitive Services",
+        "name": "Observed user symptom",
+        "value": "customers using Cognitive Services may have experienced difficulties connecting to resources. Impacted customers may have experienced timeouts or 401 authorization errors.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-007",
+    "summary": "Multiple Services incident at Australia East starting 20230830T10:30:00",
+    "signals": [
+      {
+        "timestamp": "20230830T10:30:00",
+        "source": "Multiple Services",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Australia East"
+      },
+      {
+        "timestamp": "20230830T10:30:00",
+        "source": "Multiple Services",
+        "name": "Observed user symptom",
+        "value": "customers may have experienced issues accessing or using Azure, Microsoft 365 and Power Platform services.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-008",
+    "summary": "Azure Storage incident at Central US starting 20240718T21:40:00",
+    "signals": [
+      {
+        "timestamp": "20240718T21:40:00",
+        "source": "Azure Storage",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Central US"
+      },
+      {
+        "timestamp": "20240718T21:40:00",
+        "source": "Azure Storage",
+        "name": "Observed user symptom",
+        "value": "This issue affected Virtual Machine (VM) availability, which caused downstream impact to multiple Azure services, including service availability and connectivity issues, and service management failures.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-009",
+    "summary": "SQL Database and dependent services incident at UNKNOWN starting 20200124T22:00:00",
+    "signals": [
+      {
+        "timestamp": "20200124T22:00:00",
+        "source": "SQL Database and dependent services",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20200124T22:00:00",
+        "source": "SQL Database and dependent services",
+        "name": "Observed user symptom",
+        "value": "customers in the Azure Government regions may have experienced failures when trying to access Azure SQL Database and Data Warehouse resources or dependent services.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-010",
+    "summary": "Azure Cosmos DB incident at East US starting 20221026T00:25:00",
+    "signals": [
+      {
+        "timestamp": "20221026T00:25:00",
+        "source": "Azure Cosmos DB",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: East US"
+      },
+      {
+        "timestamp": "20221026T00:25:00",
+        "source": "Azure Cosmos DB",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: East US"
+      },
+      {
+        "timestamp": "20221026T00:25:00",
+        "source": "Azure Cosmos DB",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: East US"
+      },
+      {
+        "timestamp": "20221026T00:25:00",
+        "source": "Azure Cosmos DB",
+        "name": "Observed user symptom",
+        "value": "Connections to Azure Cosmos DB accounts in this region may have resulted in an error or timeout.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-011",
+    "summary": "Azure Cosmos DB incident at East US starting 20220104T12:30:00",
+    "signals": [
+      {
+        "timestamp": "20220104T12:30:00",
+        "source": "Azure Cosmos DB",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: East US"
+      },
+      {
+        "timestamp": "20220104T12:30:00",
+        "source": "Azure Cosmos DB",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: East US"
+      },
+      {
+        "timestamp": "20220104T12:30:00",
+        "source": "Azure Cosmos DB",
+        "name": "Observed user symptom",
+        "value": "customers with Azure Cosmos DB accounts in East US may have experienced connectivity and service availability errors while accessing their Cosmos DB databases",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-012",
+    "summary": "Azure Cosmos DB incident at West US starting 20210211T23:23:00",
+    "signals": [
+      {
+        "timestamp": "20210211T23:23:00",
+        "source": "Azure Cosmos DB",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: West US"
+      },
+      {
+        "timestamp": "20210211T23:23:00",
+        "source": "Azure Cosmos DB",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using Azure Cosmos DB in West US may have experienced issues connecting to resources.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-013",
+    "summary": "Azure Monitor incident at UNKNOWN starting 20230706T23:15:00",
+    "signals": [
+      {
+        "timestamp": "20230706T23:15:00",
+        "source": "Azure Monitor",
+        "name": "Anomalous behaviour",
+        "value": "others",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20230706T23:15:00",
+        "source": "Azure Monitor",
+        "name": "Observed user symptom",
+        "value": "a subset of data for Azure Monitor Log Analytics and Microsoft Sentinel failed to ingest.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-014",
+    "summary": "Virtual Machines incident at UNKNOWN starting UNKNOWN",
+    "signals": [
+      {
+        "timestamp": "UNKNOWN",
+        "source": "Virtual Machines",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "UNKNOWN",
+        "source": "Virtual Machines",
+        "name": "Observed user symptom",
+        "value": "Virtual Machines customers may have experienced unresponsiveness and startup failures on Windows machines using the CrowdStrike Falcon agent",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-015",
+    "summary": "UNKNOWN incident at North America starting 20200124T21:03:00",
+    "signals": [
+      {
+        "timestamp": "20200124T21:03:00",
+        "source": "UNKNOWN",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: North America"
+      },
+      {
+        "timestamp": "20200124T21:03:00",
+        "source": "UNKNOWN",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: North America"
+      },
+      {
+        "timestamp": "20200124T21:03:00",
+        "source": "UNKNOWN",
+        "name": "Observed user symptom",
+        "value": "a programming error caused network congestion, dropping around 10% of traffic, and causing high latency for services traversing the network between data centers.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-016",
+    "summary": "Azure Resources incident at North America starting 20191212T09:45:00",
+    "signals": [
+      {
+        "timestamp": "20191212T09:45:00",
+        "source": "Azure Resources",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: North America"
+      },
+      {
+        "timestamp": "20191212T09:45:00",
+        "source": "Azure Resources",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: North America"
+      },
+      {
+        "timestamp": "20191212T09:45:00",
+        "source": "Azure Resources",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: North America"
+      },
+      {
+        "timestamp": "20191212T09:45:00",
+        "source": "Azure Resources",
+        "name": "Observed user symptom",
+        "value": "a subset of customers in North America may have experienced degraded performance, network drops, or timeouts when accessing Azure resources.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-017",
+    "summary": "Multiple Services incident at South Central US starting 20230123T15:39:00",
+    "signals": [
+      {
+        "timestamp": "20230123T15:39:00",
+        "source": "Multiple Services",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: South Central US"
+      },
+      {
+        "timestamp": "20230123T15:39:00",
+        "source": "Multiple Services",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: South Central US"
+      },
+      {
+        "timestamp": "20230123T15:39:00",
+        "source": "Multiple Services",
+        "name": "Observed user symptom",
+        "value": "a subset of customers in the South Central US region may have experienced increased latency and/or intermittent connectivity issues while accessing services hosted in the region.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-018",
+    "summary": "Networking incident at West Europe (Amsterdam) or Southeast Asia (Singapore) starting 20200221T22:17:00",
+    "signals": [
+      {
+        "timestamp": "20200221T22:17:00",
+        "source": "Networking",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: West Europe (Amsterdam) or Southeast Asia (Singapore)"
+      },
+      {
+        "timestamp": "20200221T22:17:00",
+        "source": "Networking",
+        "name": "Observed user symptom",
+        "value": "Azure customers may have experienced network connection failures for IPv4 traffic.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-019",
+    "summary": "Wide Area Network incident at Multiple Regions starting 20220629T02:40:00",
+    "signals": [
+      {
+        "timestamp": "20220629T02:40:00",
+        "source": "Wide Area Network",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20220629T02:40:00",
+        "source": "Wide Area Network",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20220629T02:40:00",
+        "source": "Wide Area Network",
+        "name": "Observed user symptom",
+        "value": "a subset of customers experienced intermittent network failures and packet loss due to an issue with a router in the Microsoft Wide Area Network (WAN) in the London, UK area",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-020",
+    "summary": "Azure Network Infrastructure incident at Brazil Southeast starting 20210727T13:48:00",
+    "signals": [
+      {
+        "timestamp": "20210727T13:48:00",
+        "source": "Azure Network Infrastructure",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Brazil Southeast"
+      },
+      {
+        "timestamp": "20210727T13:48:00",
+        "source": "Azure Network Infrastructure",
+        "name": "Observed user symptom",
+        "value": "a subset of customers experienced issues connecting to their services in the Brazil Southeast region.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-021",
+    "summary": "Network Connectivity Issues incident at Multiple Regions starting 20220729T08:00:00",
+    "signals": [
+      {
+        "timestamp": "20220729T08:00:00",
+        "source": "Network Connectivity Issues",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20220729T08:00:00",
+        "source": "Network Connectivity Issues",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20220729T08:00:00",
+        "source": "Network Connectivity Issues",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20220729T08:00:00",
+        "source": "Network Connectivity Issues",
+        "name": "Observed user symptom",
+        "value": "customers may have experienced connectivity issues such as network drops, latency, and/or degradation when attempting to access or manage Azure resources in multiple regions.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-022",
+    "summary": "Azure Front Door and Azure CDN incident at Multiple Regions starting 20210811T06:30:00",
+    "signals": [
+      {
+        "timestamp": "20210811T06:30:00",
+        "source": "Azure Front Door and Azure CDN",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20210811T06:30:00",
+        "source": "Azure Front Door and Azure CDN",
+        "name": "Observed user symptom",
+        "value": "a subset of customers leveraging Azure Front Door and Azure CDN Standard from Microsoft in Japan East, Japan West, Korea South, Korea Central and/or West US regions may have experienced intermittent HTTPS request connectivity failures when trying to reach their applications.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-023",
+    "summary": "Azure Resource Manager incident at West Europe starting 20230323T02:20:00",
+    "signals": [
+      {
+        "timestamp": "20230323T02:20:00",
+        "source": "Azure Resource Manager",
+        "name": "Anomalous behaviour",
+        "value": "others",
+        "note": "location: West Europe"
+      },
+      {
+        "timestamp": "20230323T02:20:00",
+        "source": "Azure Resource Manager",
+        "name": "Observed user symptom",
+        "value": "you may have experienced issues using Azure Resource Manager (ARM) when performing resource management operations in the West Europe region.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-024",
+    "summary": "Azure Portal incident at UNKNOWN starting 20230609T15:10:00",
+    "signals": [
+      {
+        "timestamp": "20230609T15:10:00",
+        "source": "Azure Portal",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20230609T15:10:00",
+        "source": "Azure Portal",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20230609T15:10:00",
+        "source": "Azure Portal",
+        "name": "Observed user symptom",
+        "value": "customers may have experienced error notifications when trying to access the Azure Portal (portal.azure.com), and actions to load new HTTP content in the Azure Portal may have resulted in error notifications. Customers may also have experienced issues accessing other services built on the Azure Portal, like the Microsoft Entra Admin center (entra.microsoft.com) and Microsoft Intune (intune.microso",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-025",
+    "summary": "Azure Software Load Balancer incident at Multiple Regions starting 20220628T05:26:00",
+    "signals": [
+      {
+        "timestamp": "20220628T05:26:00",
+        "source": "Azure Software Load Balancer",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20220628T05:26:00",
+        "source": "Azure Software Load Balancer",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20220628T05:26:00",
+        "source": "Azure Software Load Balancer",
+        "name": "Observed user symptom",
+        "value": "a subset of customers experienced intermittent network failures and packet loss while trying to connect to resources behind a Software Load Balancer (SLB).",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-026",
+    "summary": "Virtual Machines incident at East US starting 20230916T07:24:00",
+    "signals": [
+      {
+        "timestamp": "20230916T07:24:00",
+        "source": "Virtual Machines",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: East US"
+      },
+      {
+        "timestamp": "20230916T07:24:00",
+        "source": "Virtual Machines",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using Virtual Machines (VMs) in the East US region experienced connectivity issues.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-027",
+    "summary": "UNKNOWN incident at West Central US starting 20200315T20:30:00",
+    "signals": [
+      {
+        "timestamp": "20200315T20:30:00",
+        "source": "UNKNOWN",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: West Central US"
+      },
+      {
+        "timestamp": "20200315T20:30:00",
+        "source": "UNKNOWN",
+        "name": "Observed user symptom",
+        "value": "a subset of customers in West Central US may have experienced issues connecting to resources hosted in this region.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-028",
+    "summary": "Multiple Services incident at East US starting 20220607T02:41:00",
+    "signals": [
+      {
+        "timestamp": "20220607T02:41:00",
+        "source": "Multiple Services",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: East US"
+      },
+      {
+        "timestamp": "20220607T02:41:00",
+        "source": "Multiple Services",
+        "name": "Observed user symptom",
+        "value": "a subset of customers experienced difficulties connecting to resources hosted in one particular Availability Zone (AZ) of the East US 2 region.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-029",
+    "summary": "UNKNOWN incident at Multiple Regions starting 20200120T15:01:00",
+    "signals": [
+      {
+        "timestamp": "20200120T15:01:00",
+        "source": "UNKNOWN",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20200120T15:01:00",
+        "source": "UNKNOWN",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20200120T15:01:00",
+        "source": "UNKNOWN",
+        "name": "Observed user symptom",
+        "value": "a subset of customers in Sweden, Finland, Norway, and Russia may have experienced increased latency or difficulties connecting to Azure services.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-030",
+    "summary": "Azure Front Door incident at Multiple Regions starting 20240730T11:45:00",
+    "signals": [
+      {
+        "timestamp": "20240730T11:45:00",
+        "source": "Azure Front Door",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20240730T11:45:00",
+        "source": "Azure Front Door",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20240730T11:45:00",
+        "source": "Azure Front Door",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20240730T11:45:00",
+        "source": "Azure Front Door",
+        "name": "Observed user symptom",
+        "value": "a subset of customers experienced intermittent connection errors, timeouts, or latency spikes while connecting to Microsoft services that leverage Azure Front Door (AFD) and Azure Content Delivery Network (CDN).",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-031",
+    "summary": "Azure Database incident at West US starting 20240419T04:26:00",
+    "signals": [
+      {
+        "timestamp": "20240419T04:26:00",
+        "source": "Azure Database",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: West US"
+      },
+      {
+        "timestamp": "20240419T04:26:00",
+        "source": "Azure Database",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: West US"
+      },
+      {
+        "timestamp": "20240419T04:26:00",
+        "source": "Azure Database",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: West US"
+      },
+      {
+        "timestamp": "20240419T04:26:00",
+        "source": "Azure Database",
+        "name": "Observed user symptom",
+        "value": "Connectivity issues, all connections may have failed for a subset of customers. UI and Databricks SQL queries may have timed out, users may have experienced failures launching Databricks SQL Serverless Warehouses and may have been unable to access UC APIs, and customers may have observed errors citing \u201cAuthentication is temporarily unavailable\u201d or \u201cTEMPORARILY_UNAVAILABLE\u201d.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-032",
+    "summary": "UNKNOWN incident at West Europe starting 20230705T07:22:00",
+    "signals": [
+      {
+        "timestamp": "20230705T07:22:00",
+        "source": "UNKNOWN",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: West Europe"
+      },
+      {
+        "timestamp": "20230705T07:22:00",
+        "source": "UNKNOWN",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: West Europe"
+      },
+      {
+        "timestamp": "20230705T07:22:00",
+        "source": "UNKNOWN",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: West Europe"
+      },
+      {
+        "timestamp": "20230705T07:22:00",
+        "source": "UNKNOWN",
+        "name": "Observed user symptom",
+        "value": "Azure customers using the West Europe region may have experienced packet drops, timeouts, and/or increased latency.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-033",
+    "summary": "Azure Storage incident at Japan East starting 20210226T03:26:00",
+    "signals": [
+      {
+        "timestamp": "20210226T03:26:00",
+        "source": "Azure Storage",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: Japan East"
+      },
+      {
+        "timestamp": "20210226T03:26:00",
+        "source": "Azure Storage",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: Japan East"
+      },
+      {
+        "timestamp": "20210226T03:26:00",
+        "source": "Azure Storage",
+        "name": "Observed user symptom",
+        "value": "a subset of customers in Japan East may have experienced service degradation and increased latency for resources utilizing Azure Storage, including failure of virtual machine disks.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-034",
+    "summary": "Multiple Services incident at Southeast United States (US) starting 20200814T02:20:00",
+    "signals": [
+      {
+        "timestamp": "20200814T02:20:00",
+        "source": "Multiple Services",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: Southeast United States (US)"
+      },
+      {
+        "timestamp": "20200814T02:20:00",
+        "source": "Multiple Services",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Southeast United States (US)"
+      },
+      {
+        "timestamp": "20200814T02:20:00",
+        "source": "Multiple Services",
+        "name": "Observed user symptom",
+        "value": "a subset of customers connecting through one of Microsoft's edge-nodes (https://aka.ms/MSGlobalNetwork) in the Southeast United States (US) may have experienced intermittent periods of degraded connectivity when attempting to connect to Azure, Microsoft 365, and Xbox resources.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-035",
+    "summary": "Azure Storage incident at West Europe starting 20230306T03:50:00",
+    "signals": [
+      {
+        "timestamp": "20230306T03:50:00",
+        "source": "Azure Storage",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: West Europe"
+      },
+      {
+        "timestamp": "20230306T03:50:00",
+        "source": "Azure Storage",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: West Europe"
+      },
+      {
+        "timestamp": "20230306T03:50:00",
+        "source": "Azure Storage",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using Azure Storage may have experienced greater than expected throttling when performing requests against Storage resources located in the West Europe region. Azure services dependent on Azure Storage may also have experienced intermittent failures and degraded performance due to this issue.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-036",
+    "summary": "Multiple Services incident at West US starting 20220827T02:47:00",
+    "signals": [
+      {
+        "timestamp": "20220827T02:47:00",
+        "source": "Multiple Services",
+        "name": "Service unavailability",
+        "value": "unvail",
+        "note": "location: West US"
+      },
+      {
+        "timestamp": "20220827T02:47:00",
+        "source": "Multiple Services",
+        "name": "Observed user symptom",
+        "value": "a subset of customers experienced failures when trying to access resources hosted in the West US 2 region.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-037",
+    "summary": "UNKNOWN incident at West Europe starting 20200903T09:21:00",
+    "signals": [
+      {
+        "timestamp": "20200903T09:21:00",
+        "source": "UNKNOWN",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: West Europe"
+      },
+      {
+        "timestamp": "20200903T09:21:00",
+        "source": "UNKNOWN",
+        "name": "Service unavailability",
+        "value": "unvail",
+        "note": "location: West Europe"
+      },
+      {
+        "timestamp": "20200903T09:21:00",
+        "source": "UNKNOWN",
+        "name": "Observed user symptom",
+        "value": "a subset of customers may have experienced intermittent latency or issues connecting to resources hosted in West Europe.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-038",
+    "summary": "Azure Front Door incident at UNKNOWN starting 20240805T18:22:00",
+    "signals": [
+      {
+        "timestamp": "20240805T18:22:00",
+        "source": "Azure Front Door",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20240805T18:22:00",
+        "source": "Azure Front Door",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20240805T18:22:00",
+        "source": "Azure Front Door",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20240805T18:22:00",
+        "source": "Azure Front Door",
+        "name": "Observed user symptom",
+        "value": "some customers experienced intermittent connection errors, timeouts, or increased latency while connecting to Microsoft services that leverage Azure Front Door (AFD)",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-039",
+    "summary": "Azure Resource Manager incident at Multiple Regions starting 20240121T01:30:00",
+    "signals": [
+      {
+        "timestamp": "20240121T01:30:00",
+        "source": "Azure Resource Manager",
+        "name": "Anomalous behaviour",
+        "value": "others",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20240121T01:30:00",
+        "source": "Azure Resource Manager",
+        "name": "Observed user symptom",
+        "value": "customers attempting to leverage Azure Resource Manager (ARM) may have experienced issues when performing resource management operations.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-040",
+    "summary": "Azure Front Door and Azure CDN incident at Multiple Regions starting 20210712T14:55:00",
+    "signals": [
+      {
+        "timestamp": "20210712T14:55:00",
+        "source": "Azure Front Door and Azure CDN",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20210712T14:55:00",
+        "source": "Azure Front Door and Azure CDN",
+        "name": "Service unavailability",
+        "value": "unvail",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20210712T14:55:00",
+        "source": "Azure Front Door and Azure CDN",
+        "name": "Observed user symptom",
+        "value": "a subset of customers primarily in the US and Canada experienced increased latency and connection timeouts when connecting to Azure Front Door and Azure CDN Standard from Microsoft.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-041",
+    "summary": "Multiple Services incident at Multiple Regions starting 20221102T00:42:00",
+    "signals": [
+      {
+        "timestamp": "20221102T00:42:00",
+        "source": "Multiple Services",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20221102T00:42:00",
+        "source": "Multiple Services",
+        "name": "Observed user symptom",
+        "value": "customers experienced failures when attempting to provision new resources in a subset of Azure services including Application Gateway, Bastion, Container Apps, Database Services (MySQL - Flexible Server, Postgres - Flexible Server, and others), ExpressRoute, HDInsight, Open AI, SQL Managed Instance, Stream Analytics, VMware Solution, and VPN Gateway.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-042",
+    "summary": "Multiple Services incident at UNKNOWN starting 20201007T18:20:00",
+    "signals": [
+      {
+        "timestamp": "20201007T18:20:00",
+        "source": "Multiple Services",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20201007T18:20:00",
+        "source": "Multiple Services",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20201007T18:20:00",
+        "source": "Multiple Services",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20201007T18:20:00",
+        "source": "Multiple Services",
+        "name": "Observed user symptom",
+        "value": "a subset of customers may have encountered increased latency, packet loss, failed connections and authentication failures across multiple Azure services.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-043",
+    "summary": "Azure Active Directory\u2019s Access Panel incident at UNKNOWN starting 20211109T14:03:00",
+    "signals": [
+      {
+        "timestamp": "20211109T14:03:00",
+        "source": "Azure Active Directory\u2019s Access Panel",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20211109T14:03:00",
+        "source": "Azure Active Directory\u2019s Access Panel",
+        "name": "Observed user symptom",
+        "value": "customers using Azure Active Directory\u2019s Access Panel whose traffic was routed through West Central US and Central US may have experienced issues when attempting to access or use Access Panel functionality.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-044",
+    "summary": "Azure Resource Manager incident at Multiple Regions starting 20220113T09:00:00",
+    "signals": [
+      {
+        "timestamp": "20220113T09:00:00",
+        "source": "Azure Resource Manager",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20220113T09:00:00",
+        "source": "Azure Resource Manager",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20220113T09:00:00",
+        "source": "Azure Resource Manager",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using Azure Resource Manager (ARM) to deploy, modify, or remove Azure resources experienced delays, timeouts, and failures which were visible for long running operations executed on the platform.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-045",
+    "summary": "Azure Active Directory incident at UNKNOWN starting 20200928T21:25:00",
+    "signals": [
+      {
+        "timestamp": "20200928T21:25:00",
+        "source": "Azure Active Directory",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20200928T21:25:00",
+        "source": "Azure Active Directory",
+        "name": "Observed user symptom",
+        "value": "customers may have encountered errors performing authentication operations for all Microsoft and third-party applications and services that depend on Azure Active Directory (Azure AD) for authentication.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-046",
+    "summary": "Azure Portal incident at UNKNOWN starting 20191227T15:02:00",
+    "signals": [
+      {
+        "timestamp": "20191227T15:02:00",
+        "source": "Azure Portal",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20191227T15:02:00",
+        "source": "Azure Portal",
+        "name": "Observed user symptom",
+        "value": "customers using the Azure Portal may have received failure notifications or 404 errors when attempting to create new resources through the Azure Portal due to the Marketplace Blade not loading.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-047",
+    "summary": "Multiple Services incident at Multiple Regions starting 20210520T06:52:00",
+    "signals": [
+      {
+        "timestamp": "20210520T06:52:00",
+        "source": "Multiple Services",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20210520T06:52:00",
+        "source": "Multiple Services",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Multiple Regions"
+      },
+      {
+        "timestamp": "20210520T06:52:00",
+        "source": "Multiple Services",
+        "name": "Observed user symptom",
+        "value": "a subset of Azure customers may have experienced intermittent errors when attempting to access the Azure portal and other Microsoft and Azure services.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-048",
+    "summary": "Virtual Machines incident at UNKNOWN starting 20200707T07:24:00",
+    "signals": [
+      {
+        "timestamp": "20200707T07:24:00",
+        "source": "Virtual Machines",
+        "name": "Service unavailability",
+        "value": "unvail",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20200707T07:24:00",
+        "source": "Virtual Machines",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using Virtual Machines (VMs) may have experienced intermittent connection failures when trying to access some virtual machines.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-049",
+    "summary": "Azure Active Directory incident at UNKNOWN starting 20200614T23:00:00",
+    "signals": [
+      {
+        "timestamp": "20200614T23:00:00",
+        "source": "Azure Active Directory",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20200614T23:00:00",
+        "source": "Azure Active Directory",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using Azure Active Directory may have experienced authentication issues when accessing resources. Customers may have received the following error message \u201cAADSTS90033: A Transient error has occurred. Please try again.\u201d",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-050",
+    "summary": "Azure Resource Manager incident at UNKNOWN starting 20220301T11:49:00",
+    "signals": [
+      {
+        "timestamp": "20220301T11:49:00",
+        "source": "Azure Resource Manager",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20220301T11:49:00",
+        "source": "Azure Resource Manager",
+        "name": "Observed user symptom",
+        "value": "a subset of customers experienced errors when using Azure Resource Manager to perform service management operations in the Azure Government cloud.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-051",
+    "summary": "Azure Storage Premium File Shares incident at East US starting 20200918T11:30:00",
+    "signals": [
+      {
+        "timestamp": "20200918T11:30:00",
+        "source": "Azure Storage Premium File Shares",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: East US"
+      },
+      {
+        "timestamp": "20200918T11:30:00",
+        "source": "Azure Storage Premium File Shares",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: East US"
+      },
+      {
+        "timestamp": "20200918T11:30:00",
+        "source": "Azure Storage Premium File Shares",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using Azure Storage Premium File Shares in East US may have experienced issues accessing services. Other downstream services may have seen impact or experienced service degradation.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-052",
+    "summary": "Azure Active Directory incident at UNKNOWN starting 20211116T19:30:00",
+    "signals": [
+      {
+        "timestamp": "20211116T19:30:00",
+        "source": "Azure Active Directory",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20211116T19:30:00",
+        "source": "Azure Active Directory",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using Azure Active Directory B2C in the Australia region may have encountered failures while attempting to authenticate.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-053",
+    "summary": "Azure Resource Manager incident at UNKNOWN starting 20210629T22:24:00",
+    "signals": [
+      {
+        "timestamp": "20210629T22:24:00",
+        "source": "Azure Resource Manager",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20210629T22:24:00",
+        "source": "Azure Resource Manager",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20210629T22:24:00",
+        "source": "Azure Resource Manager",
+        "name": "Observed user symptom",
+        "value": "a subset of Azure customers may have experienced intermittent errors when attempting to access the Azure portal and other Microsoft and Azure services.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-054",
+    "summary": "Multiple Services incident at UNKNOWN starting 20211216T01:00:00",
+    "signals": [
+      {
+        "timestamp": "20211216T01:00:00",
+        "source": "Multiple Services",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20211216T01:00:00",
+        "source": "Multiple Services",
+        "name": "Observed user symptom",
+        "value": "Azure Active Directory (Azure AD) users may have experienced impact when accessing Microsoft 365, Dynamics 365 and Azure services.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-055",
+    "summary": "Virtual Machines incident at UNKNOWN starting 20211013T06:27:00",
+    "signals": [
+      {
+        "timestamp": "20211013T06:27:00",
+        "source": "Virtual Machines",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20211013T06:27:00",
+        "source": "Virtual Machines",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using Windows-based Virtual Machines (Windows VM) may have received failure notifications when performing service management operations - such as start, create, update, delete. Deployments of new VMs and any updates to extensions may have failed.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-056",
+    "summary": "Managed Database services incident at China North starting 20200422T17:37:00",
+    "signals": [
+      {
+        "timestamp": "20200422T17:37:00",
+        "source": "Managed Database services",
+        "name": "Anomalous behaviour",
+        "value": "others",
+        "note": "location: China North"
+      },
+      {
+        "timestamp": "20200422T17:37:00",
+        "source": "Managed Database services",
+        "name": "Observed user symptom",
+        "value": "a subset of customers may have seen issues affecting service management operations for Azure SQL Database, Azure SQL Database Managed Instance, Azure Database for MariaDB, Azure Database for MySQL, Azure Database for PostgreSQL and Azure Synapse Analytics services in China North.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-057",
+    "summary": "UNKNOWN incident at North Europe starting 20210707T21:19:00",
+    "signals": [
+      {
+        "timestamp": "20210707T21:19:00",
+        "source": "UNKNOWN",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: North Europe"
+      },
+      {
+        "timestamp": "20210707T21:19:00",
+        "source": "UNKNOWN",
+        "name": "Observed user symptom",
+        "value": "a subset of customers in North Europe may have intermittently received errors when performing service management operations for services that rely on compute resources in this region.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-058",
+    "summary": "Multiple Services incident at South Central US starting 20200228T12:48:00",
+    "signals": [
+      {
+        "timestamp": "20200228T12:48:00",
+        "source": "Multiple Services",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: South Central US"
+      },
+      {
+        "timestamp": "20200228T12:48:00",
+        "source": "Multiple Services",
+        "name": "Observed user symptom",
+        "value": "a subset of customers in South Central US may have encountered failure notifications when performing service management operations on resources hosted in this region.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-059",
+    "summary": "UNKNOWN incident at China starting 20200305T21:03:00",
+    "signals": [
+      {
+        "timestamp": "20200305T21:03:00",
+        "source": "UNKNOWN",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: China"
+      },
+      {
+        "timestamp": "20200305T21:03:00",
+        "source": "UNKNOWN",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: China"
+      },
+      {
+        "timestamp": "20200305T21:03:00",
+        "source": "UNKNOWN",
+        "name": "Observed user symptom",
+        "value": "a subset of customers in the Azure China regions may have encountered failures when performing service management operations on resources hosted in these regions. Customers may also have experienced authentication failures when attempting to access the Azure portal or other Azure resources in the Azure China regions.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-060",
+    "summary": "Managed Identities for Azure resources incident at Australia East starting 20240712T00:55:00",
+    "signals": [
+      {
+        "timestamp": "20240712T00:55:00",
+        "source": "Managed Identities for Azure resources",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: Australia East"
+      },
+      {
+        "timestamp": "20240712T00:55:00",
+        "source": "Managed Identities for Azure resources",
+        "name": "Observed user symptom",
+        "value": "A platform issue caused some of our 'Managed Identities for Azure resources' (formerly Managed Service Identity or MSI) customers to experience failures when requesting managed identity tokens or performing management operations for managed identities in the Australia East region",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-061",
+    "summary": "Azure Active Directory B2C incident at North Europe/West Europe starting 20201027T08:40:00",
+    "signals": [
+      {
+        "timestamp": "20201027T08:40:00",
+        "source": "Azure Active Directory B2C",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: North Europe/West Europe"
+      },
+      {
+        "timestamp": "20201027T08:40:00",
+        "source": "Azure Active Directory B2C",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: North Europe/West Europe"
+      },
+      {
+        "timestamp": "20201027T08:40:00",
+        "source": "Azure Active Directory B2C",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using Azure Active Directory B2C (AAD B2C) in North Europe/West Europe may have experienced errors when connecting to the service.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-062",
+    "summary": "Azure AD B2C incident at UNKNOWN starting 20220316T09:13:00",
+    "signals": [
+      {
+        "timestamp": "20220316T09:13:00",
+        "source": "Azure AD B2C",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20220316T09:13:00",
+        "source": "Azure AD B2C",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20220316T09:13:00",
+        "source": "Azure AD B2C",
+        "name": "Observed user symptom",
+        "value": "end-users of customers using Azure Active Directory B2C may have experienced errors and timeouts when attempting to sign in or sign up.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-063",
+    "summary": "Multiple Services incident at UNKNOWN starting 20211209T21:00:00",
+    "signals": [
+      {
+        "timestamp": "20211209T21:00:00",
+        "source": "Multiple Services",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20211209T21:00:00",
+        "source": "Multiple Services",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using App Service and/or Azure Functions may have encountered issues with deployments using web deploy, managing WebJobs, connecting to Web SSH console, executing certain Diagnostic Tools using Azure portal or while accessing SCM endpoint.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-064",
+    "summary": "Azure CDN and Azure Kubernetes Service incident at UNKNOWN starting 20191211T17:24:00",
+    "signals": [
+      {
+        "timestamp": "20191211T17:24:00",
+        "source": "Azure CDN and Azure Kubernetes Service",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20191211T17:24:00",
+        "source": "Azure CDN and Azure Kubernetes Service",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20191211T17:24:00",
+        "source": "Azure CDN and Azure Kubernetes Service",
+        "name": "Observed user symptom",
+        "value": "clients of customers attempting to reach Azure CDN from Verizon endpoints would intermittently receive HTTP (5XX) errors or connection failures instead of expected content.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-065",
+    "summary": "Azure Key Vault incident at UNKNOWN starting 20220818T16:30:00",
+    "signals": [
+      {
+        "timestamp": "20220818T16:30:00",
+        "source": "Azure Key Vault",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20220818T16:30:00",
+        "source": "Azure Key Vault",
+        "name": "Observed user symptom",
+        "value": "a platform issue caused Azure offerings such as Bastion, ExpressRoute, Azure Container Apps, Azure ML, Azure Managed HSM, Azure Confidential VMs, Azure Database Services (MySQL - Flexible Server, Postgres- Flexible Server, PostgreSQL \u2013 Hyperscale) to experience provisioning failures globally.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-066",
+    "summary": "Azure Portal incident at UNKNOWN starting 20200224T19:45:00",
+    "signals": [
+      {
+        "timestamp": "20200224T19:45:00",
+        "source": "Azure Portal",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20200224T19:45:00",
+        "source": "Azure Portal",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20200224T19:45:00",
+        "source": "Azure Portal",
+        "name": "Observed user symptom",
+        "value": "a limited subset of customers may have encountered HTTP 503 error codes when attempting to access the Azure Portal.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-067",
+    "summary": "Azure Portal incident at UNKNOWN starting 20200429T18:41:00",
+    "signals": [
+      {
+        "timestamp": "20200429T18:41:00",
+        "source": "Azure Portal",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20200429T18:41:00",
+        "source": "Azure Portal",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20200429T18:41:00",
+        "source": "Azure Portal",
+        "name": "Observed user symptom",
+        "value": "a subset of customers may have experienced issues accessing resources in their Azure Portal and received an \"Access Denied\" error message.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-068",
+    "summary": "Azure Data Factory incident at West Europe starting 20220113T10:10:00",
+    "signals": [
+      {
+        "timestamp": "20220113T10:10:00",
+        "source": "Azure Data Factory",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: West Europe"
+      },
+      {
+        "timestamp": "20220113T10:10:00",
+        "source": "Azure Data Factory",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: West Europe"
+      },
+      {
+        "timestamp": "20220113T10:10:00",
+        "source": "Azure Data Factory",
+        "name": "Observed user symptom",
+        "value": "a subset of customers may have experienced issues, timeouts, or failures for some service management operations for services leveraging Azure Resource Manager (ARM).",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-069",
+    "summary": "UNKNOWN incident at Argentina and Uruguay starting 20210309T17:21:00",
+    "signals": [
+      {
+        "timestamp": "20210309T17:21:00",
+        "source": "UNKNOWN",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Argentina and Uruguay"
+      },
+      {
+        "timestamp": "20210309T17:21:00",
+        "source": "UNKNOWN",
+        "name": "Observed user symptom",
+        "value": "customers in these areas may have experienced intermittent issues connecting to Azure resources.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-070",
+    "summary": "Azure Portal incident at UNKNOWN starting 20210510T15:24:00",
+    "signals": [
+      {
+        "timestamp": "20210510T15:24:00",
+        "source": "Azure Portal",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20210510T15:24:00",
+        "source": "Azure Portal",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20210510T15:24:00",
+        "source": "Azure Portal",
+        "name": "Observed user symptom",
+        "value": "customers may have experienced intermittent 500-level errors or an intermittent latency when accessing the Azure portal.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-071",
+    "summary": "Azure Front Door incident at UNKNOWN starting 20201006T17:00:00",
+    "signals": [
+      {
+        "timestamp": "20201006T17:00:00",
+        "source": "Azure Front Door",
+        "name": "Anomalous behaviour",
+        "value": "others",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20201006T17:00:00",
+        "source": "Azure Front Door",
+        "name": "Observed user symptom",
+        "value": "a subset of customers may have experienced traffic routing to unhealthy backends.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-072",
+    "summary": "Microsoft Graph incident at North America starting 20211112T02:00:00",
+    "signals": [
+      {
+        "timestamp": "20211112T02:00:00",
+        "source": "Microsoft Graph",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: North America"
+      },
+      {
+        "timestamp": "20211112T02:00:00",
+        "source": "Microsoft Graph",
+        "name": "Observed user symptom",
+        "value": "a subset of customers primarily located in the North America and APAC geographies may have encountered intermittent 400-level errors when attempting to access Microsoft Graph APIs.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-073",
+    "summary": "US Government Cloud incident at US starting 20200304T14:00:00",
+    "signals": [
+      {
+        "timestamp": "20200304T14:00:00",
+        "source": "US Government Cloud",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: US"
+      },
+      {
+        "timestamp": "20200304T14:00:00",
+        "source": "US Government Cloud",
+        "name": "Service unavailability",
+        "value": "unvail",
+        "note": "location: US"
+      },
+      {
+        "timestamp": "20200304T14:00:00",
+        "source": "US Government Cloud",
+        "name": "Observed user symptom",
+        "value": "a limited subset of customers in US Gov Texas and US Gov Arizona may have experienced intermittent issues or latency connecting to resources hosted in these regions.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-074",
+    "summary": "Azure DevOps incident at UNKNOWN starting 20200704T02:26:00",
+    "signals": [
+      {
+        "timestamp": "20200704T02:26:00",
+        "source": "Azure DevOps",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20200704T02:26:00",
+        "source": "Azure DevOps",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20200704T02:26:00",
+        "source": "Azure DevOps",
+        "name": "Observed user symptom",
+        "value": "customers using Azure DevOps in multiple regions may have observed connectivity errors to DevOps services.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-075",
+    "summary": "MIcrosoft Graph API incident at North America starting 20211216T14:00:00",
+    "signals": [
+      {
+        "timestamp": "20211216T14:00:00",
+        "source": "MIcrosoft Graph API",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: North America"
+      },
+      {
+        "timestamp": "20211216T14:00:00",
+        "source": "MIcrosoft Graph API",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: North America"
+      },
+      {
+        "timestamp": "20211216T14:00:00",
+        "source": "MIcrosoft Graph API",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: North America"
+      },
+      {
+        "timestamp": "20211216T14:00:00",
+        "source": "MIcrosoft Graph API",
+        "name": "Observed user symptom",
+        "value": "a subset of users in North America may have experienced performance issues and timeout errors with Microsoft Graph APIs.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-076",
+    "summary": "Multiple Services incident at UNKNOWN starting 20200122T05:55:00",
+    "signals": [
+      {
+        "timestamp": "20200122T05:55:00",
+        "source": "Multiple Services",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20200122T05:55:00",
+        "source": "Multiple Services",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using Application Gateway/WAF V2 SKU, Azure Firewall, and Azure Bastion services may have received failure notifications when performing service management operations\u2014such as create/scale, update, and delete.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-077",
+    "summary": "Azure Portal incident at UNKNOWN starting 20210903T15:00:00",
+    "signals": [
+      {
+        "timestamp": "20210903T15:00:00",
+        "source": "Azure Portal",
+        "name": "Anomalous behaviour",
+        "value": "others",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20210903T15:00:00",
+        "source": "Azure Portal",
+        "name": "Observed user symptom",
+        "value": "customers may have experienced issues while trying to create an application on the Azure portal when signed-in with their Microsoft Account (MSA).",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-078",
+    "summary": "Content Delivery Network (CDN) incident at UNKNOWN starting 20200821T18:05:00",
+    "signals": [
+      {
+        "timestamp": "20200821T18:05:00",
+        "source": "Content Delivery Network (CDN)",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20200821T18:05:00",
+        "source": "Content Delivery Network (CDN)",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using Azure CDN from Verizon may have experienced service degradation.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-079",
+    "summary": "Azure Portal incident at UNKNOWN starting 20210430T07:30:00",
+    "signals": [
+      {
+        "timestamp": "20210430T07:30:00",
+        "source": "Azure Portal",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20210430T07:30:00",
+        "source": "Azure Portal",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20210430T07:30:00",
+        "source": "Azure Portal",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "20210430T07:30:00",
+        "source": "Azure Portal",
+        "name": "Observed user symptom",
+        "value": "a subset of customers may have experienced intermittent HTTP 500 errors or general latency when trying to access the Azure Portal.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-080",
+    "summary": "Azure Network Infrastructure incident at Argentina starting 20210115T17:30:00",
+    "signals": [
+      {
+        "timestamp": "20210115T17:30:00",
+        "source": "Azure Network Infrastructure",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: Argentina"
+      },
+      {
+        "timestamp": "20210115T17:30:00",
+        "source": "Azure Network Infrastructure",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: Argentina"
+      },
+      {
+        "timestamp": "20210115T17:30:00",
+        "source": "Azure Network Infrastructure",
+        "name": "Observed user symptom",
+        "value": "customers located in Argentina attempting to access the Azure Portal and/or Azure Resources may have experienced degraded performance, network drops, or timeouts.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-081",
+    "summary": "Azure Connectivity incident at United Kingdom starting 20200511T13:30:00",
+    "signals": [
+      {
+        "timestamp": "20200511T13:30:00",
+        "source": "Azure Connectivity",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: United Kingdom"
+      },
+      {
+        "timestamp": "20200511T13:30:00",
+        "source": "Azure Connectivity",
+        "name": "Observed user symptom",
+        "value": "a limited subset of customers in the United Kingdom may have experienced connectivity issues to Azure sites and services.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-azure-082",
+    "summary": "Azure Speech Service incident at West Europe starting 20210504T06:45:00",
+    "signals": [
+      {
+        "timestamp": "20210504T06:45:00",
+        "source": "Azure Speech Service",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: West Europe"
+      },
+      {
+        "timestamp": "20210504T06:45:00",
+        "source": "Azure Speech Service",
+        "name": "Observed user symptom",
+        "value": "a subset of customers using Azure Speech Service in West Europe may have experienced failures with online transcription, batch transcription, custom speech, and translation.",
+        "note": ""
+      }
+    ],
+    "provider": "azure"
+  },
+  {
+    "id": "p2-gcp-083",
+    "summary": "Google Cloud Infrastructure Components incident at UNKNOWN starting 2020-09-24 17:58:00",
+    "signals": [
+      {
+        "timestamp": "2020-09-24 17:58:00",
+        "source": "Google Cloud Infrastructure Components",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "2020-09-24 17:58:00",
+        "source": "Google Cloud Infrastructure Components",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "2020-09-24 17:58:00",
+        "source": "Google Cloud Infrastructure Components",
+        "name": "Observed user symptom",
+        "value": "Affected customers experienced elevated error rates and latency when connecting to Google APIs. Existing workloads",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-084",
+    "summary": "Google Cloud Infrastructure Components incident at Europe starting 2021-11-12 00:30:00",
+    "signals": [
+      {
+        "timestamp": "2021-11-12 00:30:00",
+        "source": "Google Cloud Infrastructure Components",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: Europe"
+      },
+      {
+        "timestamp": "2021-11-12 00:30:00",
+        "source": "Google Cloud Infrastructure Components",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Europe"
+      },
+      {
+        "timestamp": "2021-11-12 00:30:00",
+        "source": "Google Cloud Infrastructure Components",
+        "name": "Observed user symptom",
+        "value": "Google Cloud Console - Affected customers in Europe were unable to load the console, or experienced timeouts.\\n* Container Registry - Affected customers were unable to connect to the service using the API in europe-west1.\\n* Cloud Bigtable - Affected customers in Europe experienced unavailable errors and latency for both data and admin operations.\\n* Cloud Spanner - Affected customers in Europe ex",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-085",
+    "summary": "Operations incident at UNKNOWN starting 2021-10-19 11:00:00",
+    "signals": [
+      {
+        "timestamp": "2021-10-19 11:00:00",
+        "source": "Operations",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "2021-10-19 11:00:00",
+        "source": "Operations",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "2021-10-19 11:00:00",
+        "source": "Operations",
+        "name": "Observed user symptom",
+        "value": "Affected customers may see errors when trying to query their monitoring data; Missing precomputed data from between 11:00 to 12:45 is expected, but can still be viewed via a raw query. Users might see lingering impact when running queries with large windows. Users may have received false alerts during that window based on the underlying monitoring data.\\nWe will continue to monitor the situation.",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-086",
+    "summary": "Multiple Products incident at Europe starting 2021-11-12 00:36:00",
+    "signals": [
+      {
+        "timestamp": "2021-11-12 00:36:00",
+        "source": "Multiple Products",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: Europe"
+      },
+      {
+        "timestamp": "2021-11-12 00:36:00",
+        "source": "Multiple Products",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Europe"
+      },
+      {
+        "timestamp": "2021-11-12 00:36:00",
+        "source": "Multiple Products",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: Europe"
+      },
+      {
+        "timestamp": "2021-11-12 00:36:00",
+        "source": "Multiple Products",
+        "name": "Observed user symptom",
+        "value": "Google Cloud Console - Affected customers in Europe were unable to load the console, or experienced timeouts.\\n* Container Registry - Affected customers were unable to connect to the service using the API in europe-west1.\\n* Cloud Bigtable - Affected customers in Europe experienced unavailable errors and latency for both data and admin operations.\\n* Cloud Spanner - Affected customers in Europe ex",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-087",
+    "summary": "Google BigQuery incident at US Multi-region starting 2021-10-27 02:00:00",
+    "signals": [
+      {
+        "timestamp": "2021-10-27 02:00:00",
+        "source": "Google BigQuery",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: US Multi-region"
+      },
+      {
+        "timestamp": "2021-10-27 02:00:00",
+        "source": "Google BigQuery",
+        "name": "Observed user symptom",
+        "value": "BigQuery queries may show latencies during execution",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-088",
+    "summary": "Multiple Products incident at Frankfurt (europe-west3) starting 2022-12-14 03:19:00",
+    "signals": [
+      {
+        "timestamp": "2022-12-14 03:19:00",
+        "source": "Multiple Products",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: Frankfurt (europe-west3)"
+      },
+      {
+        "timestamp": "2022-12-14 03:19:00",
+        "source": "Multiple Products",
+        "name": "Observed user symptom",
+        "value": "Affected customers may have experienced delayed log entries in Log Explorer or other export destinations for the duration of the incident.",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-089",
+    "summary": "Multiple Products incident at Iowa (us-central1) starting 2022-06-23 00:13:00",
+    "signals": [
+      {
+        "timestamp": "2022-06-23 00:13:00",
+        "source": "Multiple Products",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Iowa (us-central1)"
+      },
+      {
+        "timestamp": "2022-06-23 00:13:00",
+        "source": "Multiple Products",
+        "name": "Observed user symptom",
+        "value": "Affected Customers may have observed issues with network partitions and accessing workload VMs.\\n- Affected Customers may have experienced connectivity issues using vCenter, HCX, NSX Manager, and NSX-T Edge virtual machines.",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-090",
+    "summary": "Google Cloud Pub/Sub incident at UNKNOWN starting 2017-03-21 22:43:00",
+    "signals": [
+      {
+        "timestamp": "2017-03-21 22:43:00",
+        "source": "Google Cloud Pub/Sub",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "2017-03-21 22:43:00",
+        "source": "Google Cloud Pub/Sub",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "2017-03-21 22:43:00",
+        "source": "Google Cloud Pub/Sub",
+        "name": "Observed user symptom",
+        "value": "Cloud Pub/Sub publish, pull and ack methods experienced elevated latency, leading to timeouts. The average error rate for the issue duration was 0.66%.",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-091",
+    "summary": "Multiple Products incident at Western Europe starting 2021-07-27 06:56:46",
+    "signals": [
+      {
+        "timestamp": "2021-07-27 06:56:46",
+        "source": "Multiple Products",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: Western Europe"
+      },
+      {
+        "timestamp": "2021-07-27 06:56:46",
+        "source": "Multiple Products",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Western Europe"
+      },
+      {
+        "timestamp": "2021-07-27 06:56:46",
+        "source": "Multiple Products",
+        "name": "Observed user symptom",
+        "value": "Increased TLS handshake errors or connection terminations for GCLB traffic served from HTTPS load balancers in Western Europe.",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-092",
+    "summary": "Google Cloud Networking incident at UNKNOWN starting 2021-03-17 08:26:00",
+    "signals": [
+      {
+        "timestamp": "2021-03-17 08:26:00",
+        "source": "Google Cloud Networking",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "2021-03-17 08:26:00",
+        "source": "Google Cloud Networking",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "2021-03-17 08:26:00",
+        "source": "Google Cloud Networking",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "2021-03-17 08:26:00",
+        "source": "Google Cloud Networking",
+        "name": "Observed user symptom",
+        "value": "Google Cloud Networking experienced increased latency, packet loss, and service unavailable errors for traffic between regions and from Google to external endpoints including on-premises environments and the internet. Connectivity within a zone was not impacted.",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-093",
+    "summary": "Google Cloud infrastructure components incident at UNKNOWN starting 2019-12-08 20:59:00",
+    "signals": [
+      {
+        "timestamp": "2019-12-08 20:59:00",
+        "source": "Google Cloud infrastructure components",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "2019-12-08 20:59:00",
+        "source": "Google Cloud infrastructure components",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: UNKNOWN"
+      },
+      {
+        "timestamp": "2019-12-08 20:59:00",
+        "source": "Google Cloud infrastructure components",
+        "name": "Observed user symptom",
+        "value": "High latency and failures on queries and deployments.",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-094",
+    "summary": "Google Cloud Networking incident at US (us-east4) starting 2018-05-16 18:43:00",
+    "signals": [
+      {
+        "timestamp": "2018-05-16 18:43:00",
+        "source": "Google Cloud Networking",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: US (us-east4)"
+      },
+      {
+        "timestamp": "2018-05-16 18:43:00",
+        "source": "Google Cloud Networking",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: US (us-east4)"
+      },
+      {
+        "timestamp": "2018-05-16 18:43:00",
+        "source": "Google Cloud Networking",
+        "name": "Observed user symptom",
+        "value": "Google Compute Engine, Google Cloud VPN, and Google Cloud Network Load Balancers hosted in the us-east4 region experienced 100% packet loss from the internet and other GCP regions. Google Dedicated Interconnect Attachments located in us-east4 also experienced loss of connectivity.",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-095",
+    "summary": "Cloud Memorystore incident at Global starting 2022-10-15 18:30:00",
+    "signals": [
+      {
+        "timestamp": "2022-10-15 18:30:00",
+        "source": "Cloud Memorystore",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Global"
+      },
+      {
+        "timestamp": "2022-10-15 18:30:00",
+        "source": "Cloud Memorystore",
+        "name": "Observed user symptom",
+        "value": "Cloud Memory Store users experienced sporadic levels of inability to create new instances from 15 Dec 2022 at 18:30 PT until 19 Dec 2022 16:00, when the failure rate reached 100%; Affected customers were unable to create new instances, as the region field in the user interface (UI) could not be populated due to a metadata issue.",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-096",
+    "summary": "Google Compute Engine incident at Global starting 2022-09-14 17:00:00",
+    "signals": [
+      {
+        "timestamp": "2022-09-14 17:00:00",
+        "source": "Google Compute Engine",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Global"
+      },
+      {
+        "timestamp": "2022-09-14 17:00:00",
+        "source": "Google Compute Engine",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: Global"
+      },
+      {
+        "timestamp": "2022-09-14 17:00:00",
+        "source": "Google Compute Engine",
+        "name": "Observed user symptom",
+        "value": "100 % of customers running \u201cyum\u201d in RHEL instances received a 403 - Forbidden response. All Red Hat instances attempting to get updates encountered failures for the duration of the outage.",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-097",
+    "summary": "Google Cloud Networking incident at Global starting 2022-03-18 15:20:00",
+    "signals": [
+      {
+        "timestamp": "2022-03-18 15:20:00",
+        "source": "Google Cloud Networking",
+        "name": "Degraded performance",
+        "value": "deperf",
+        "note": "location: Global"
+      },
+      {
+        "timestamp": "2022-03-18 15:20:00",
+        "source": "Google Cloud Networking",
+        "name": "Observed user symptom",
+        "value": "Customers may have observed packet loss for traffic routed via transpacific links on Google\\'s backbone.",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-098",
+    "summary": "Google Compute Engine incident at Global starting 2022-10-01 17:30:00",
+    "signals": [
+      {
+        "timestamp": "2022-10-01 17:30:00",
+        "source": "Google Compute Engine",
+        "name": "Service unavailability",
+        "value": "unavil",
+        "note": "location: Global"
+      },
+      {
+        "timestamp": "2022-10-01 17:30:00",
+        "source": "Google Compute Engine",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: Global"
+      },
+      {
+        "timestamp": "2022-10-01 17:30:00",
+        "source": "Google Compute Engine",
+        "name": "Observed user symptom",
+        "value": "Customers attempting to connect to GCE instances created or updated after 1 December 2022 at 17:30 PT using SSH through IAP would have experienced connection failures with \u201cERROR: (gcloud.compute.start-iap-tunnel) Error while connecting [4047: 'Failed to lookup instance'].\u201d\\nThis issue only impacted SSH access, and workloads continued to run correctly. Additionally, connections without IAP and con",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-099",
+    "summary": "Multiple Products incident at Global starting 2022-06-02 10:10:00",
+    "signals": [
+      {
+        "timestamp": "2022-06-02 10:10:00",
+        "source": "Multiple Products",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: Global"
+      },
+      {
+        "timestamp": "2022-06-02 10:10:00",
+        "source": "Multiple Products",
+        "name": "Observed user symptom",
+        "value": "Affected customers may have experienced:\\n- All pre-existing Vertex models undeployed on Vertex AI Endpoints\\n- Empty responses when listing the deployed models\\n- Runtime exceptions and general errors on Predict and Explain requests\\n- Quota failure when trying to re-deploy models",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  },
+  {
+    "id": "p2-gcp-100",
+    "summary": "Google BigQuery incident at Global starting 2022-05-24 18:04:00",
+    "signals": [
+      {
+        "timestamp": "2022-05-24 18:04:00",
+        "source": "Google BigQuery",
+        "name": "Elevated error rate",
+        "value": "error",
+        "note": "location: Global"
+      },
+      {
+        "timestamp": "2022-05-24 18:04:00",
+        "source": "Google BigQuery",
+        "name": "Increased latency or delay",
+        "value": "delay",
+        "note": "location: Global"
+      },
+      {
+        "timestamp": "2022-05-24 18:04:00",
+        "source": "Google BigQuery",
+        "name": "Observed user symptom",
+        "value": "Affected customers would have experienced elevated query latencies or in some cases query failures.",
+        "note": ""
+      }
+    ],
+    "provider": "gcp"
+  }
+]

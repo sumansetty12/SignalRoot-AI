@@ -1,0 +1,702 @@
+[
+  {
+    "id": "p2-azure-001",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Cognitive Services"
+  },
+  {
+    "id": "p2-azure-002",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "azure",
+    "service": "Azure Resource Manager"
+  },
+  {
+    "id": "p2-azure-003",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "azure",
+    "service": "Azure Resource Manager"
+  },
+  {
+    "id": "p2-azure-004",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "OVERLOAD",
+    "provider": "azure",
+    "service": "Azure SQL Database"
+  },
+  {
+    "id": "p2-azure-005",
+    "expected": "Insufficient evidence",
+    "source_rc_category": "MAINTAIN",
+    "provider": "azure",
+    "service": "Azure Cosmos DB"
+  },
+  {
+    "id": "p2-azure-006",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Cognitive Services"
+  },
+  {
+    "id": "p2-azure-007",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "azure",
+    "service": "Multiple Services"
+  },
+  {
+    "id": "p2-azure-008",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "azure",
+    "service": "Azure Storage"
+  },
+  {
+    "id": "p2-azure-009",
+    "expected": "Insufficient evidence",
+    "source_rc_category": "MAINTAIN",
+    "provider": "azure",
+    "service": "SQL Database and dependent services"
+  },
+  {
+    "id": "p2-azure-010",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "azure",
+    "service": "Azure Cosmos DB"
+  },
+  {
+    "id": "p2-azure-011",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Cosmos DB"
+  },
+  {
+    "id": "p2-azure-012",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Cosmos DB"
+  },
+  {
+    "id": "p2-azure-013",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Monitor"
+  },
+  {
+    "id": "p2-azure-014",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "azure",
+    "service": "Virtual Machines"
+  },
+  {
+    "id": "p2-azure-015",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "azure",
+    "service": "UNKNOWN"
+  },
+  {
+    "id": "p2-azure-016",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "azure",
+    "service": "Azure Resources"
+  },
+  {
+    "id": "p2-azure-017",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Multiple Services"
+  },
+  {
+    "id": "p2-azure-018",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "azure",
+    "service": "Networking"
+  },
+  {
+    "id": "p2-azure-019",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Wide Area Network"
+  },
+  {
+    "id": "p2-azure-020",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Network Infrastructure"
+  },
+  {
+    "id": "p2-azure-021",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "OVERLOAD",
+    "provider": "azure",
+    "service": "Network Connectivity Issues"
+  },
+  {
+    "id": "p2-azure-022",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Front Door and Azure CDN"
+  },
+  {
+    "id": "p2-azure-023",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "OVERLOAD",
+    "provider": "azure",
+    "service": "Azure Resource Manager"
+  },
+  {
+    "id": "p2-azure-024",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "OVERLOAD",
+    "provider": "azure",
+    "service": "Azure Portal"
+  },
+  {
+    "id": "p2-azure-025",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Software Load Balancer"
+  },
+  {
+    "id": "p2-azure-026",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "azure",
+    "service": "Virtual Machines"
+  },
+  {
+    "id": "p2-azure-027",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "azure",
+    "service": "UNKNOWN"
+  },
+  {
+    "id": "p2-azure-028",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "azure",
+    "service": "Multiple Services"
+  },
+  {
+    "id": "p2-azure-029",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "azure",
+    "service": "UNKNOWN"
+  },
+  {
+    "id": "p2-azure-030",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "azure",
+    "service": "Azure Front Door"
+  },
+  {
+    "id": "p2-azure-031",
+    "expected": "Insufficient evidence",
+    "source_rc_category": "MAINTAIN",
+    "provider": "azure",
+    "service": "Azure Database"
+  },
+  {
+    "id": "p2-azure-032",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "azure",
+    "service": "UNKNOWN"
+  },
+  {
+    "id": "p2-azure-033",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "OVERLOAD",
+    "provider": "azure",
+    "service": "Azure Storage"
+  },
+  {
+    "id": "p2-azure-034",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "azure",
+    "service": "Multiple Services"
+  },
+  {
+    "id": "p2-azure-035",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "azure",
+    "service": "Azure Storage"
+  },
+  {
+    "id": "p2-azure-036",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "azure",
+    "service": "Multiple Services"
+  },
+  {
+    "id": "p2-azure-037",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "azure",
+    "service": "UNKNOWN"
+  },
+  {
+    "id": "p2-azure-038",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "azure",
+    "service": "Azure Front Door"
+  },
+  {
+    "id": "p2-azure-039",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Resource Manager"
+  },
+  {
+    "id": "p2-azure-040",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Front Door and Azure CDN"
+  },
+  {
+    "id": "p2-azure-041",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Multiple Services"
+  },
+  {
+    "id": "p2-azure-042",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Multiple Services"
+  },
+  {
+    "id": "p2-azure-043",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Active Directory\u2019s Access Panel"
+  },
+  {
+    "id": "p2-azure-044",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Resource Manager"
+  },
+  {
+    "id": "p2-azure-045",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Active Directory"
+  },
+  {
+    "id": "p2-azure-046",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Portal"
+  },
+  {
+    "id": "p2-azure-047",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Multiple Services"
+  },
+  {
+    "id": "p2-azure-048",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Virtual Machines"
+  },
+  {
+    "id": "p2-azure-049",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "OVERLOAD",
+    "provider": "azure",
+    "service": "Azure Active Directory"
+  },
+  {
+    "id": "p2-azure-050",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "azure",
+    "service": "Azure Resource Manager"
+  },
+  {
+    "id": "p2-azure-051",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Storage Premium File Shares"
+  },
+  {
+    "id": "p2-azure-052",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Active Directory"
+  },
+  {
+    "id": "p2-azure-053",
+    "expected": "Insufficient evidence",
+    "source_rc_category": "MAINTAIN",
+    "provider": "azure",
+    "service": "Azure Resource Manager"
+  },
+  {
+    "id": "p2-azure-054",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Multiple Services"
+  },
+  {
+    "id": "p2-azure-055",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Virtual Machines"
+  },
+  {
+    "id": "p2-azure-056",
+    "expected": "Insufficient evidence",
+    "source_rc_category": "MAINTAIN",
+    "provider": "azure",
+    "service": "Managed Database services"
+  },
+  {
+    "id": "p2-azure-057",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "OVERLOAD",
+    "provider": "azure",
+    "service": "UNKNOWN"
+  },
+  {
+    "id": "p2-azure-058",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "azure",
+    "service": "Multiple Services"
+  },
+  {
+    "id": "p2-azure-059",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "azure",
+    "service": "UNKNOWN"
+  },
+  {
+    "id": "p2-azure-060",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Managed Identities for Azure resources"
+  },
+  {
+    "id": "p2-azure-061",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "OVERLOAD",
+    "provider": "azure",
+    "service": "Azure Active Directory B2C"
+  },
+  {
+    "id": "p2-azure-062",
+    "expected": "Insufficient evidence",
+    "source_rc_category": "MAINTAIN",
+    "provider": "azure",
+    "service": "Azure AD B2C"
+  },
+  {
+    "id": "p2-azure-063",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "azure",
+    "service": "Multiple Services"
+  },
+  {
+    "id": "p2-azure-064",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "azure",
+    "service": "Azure CDN and Azure Kubernetes Service"
+  },
+  {
+    "id": "p2-azure-065",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "OVERLOAD",
+    "provider": "azure",
+    "service": "Azure Key Vault"
+  },
+  {
+    "id": "p2-azure-066",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "OVERLOAD",
+    "provider": "azure",
+    "service": "Azure Portal"
+  },
+  {
+    "id": "p2-azure-067",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Portal"
+  },
+  {
+    "id": "p2-azure-068",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Data Factory"
+  },
+  {
+    "id": "p2-azure-069",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "azure",
+    "service": "UNKNOWN"
+  },
+  {
+    "id": "p2-azure-070",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "OVERLOAD",
+    "provider": "azure",
+    "service": "Azure Portal"
+  },
+  {
+    "id": "p2-azure-071",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "azure",
+    "service": "Azure Front Door"
+  },
+  {
+    "id": "p2-azure-072",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Microsoft Graph"
+  },
+  {
+    "id": "p2-azure-073",
+    "expected": "Insufficient evidence",
+    "source_rc_category": "MAINTAIN",
+    "provider": "azure",
+    "service": "US Government Cloud"
+  },
+  {
+    "id": "p2-azure-074",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "azure",
+    "service": "Azure DevOps"
+  },
+  {
+    "id": "p2-azure-075",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "MIcrosoft Graph API"
+  },
+  {
+    "id": "p2-azure-076",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Multiple Services"
+  },
+  {
+    "id": "p2-azure-077",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "OVERLOAD",
+    "provider": "azure",
+    "service": "Azure Portal"
+  },
+  {
+    "id": "p2-azure-078",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Content Delivery Network (CDN)"
+  },
+  {
+    "id": "p2-azure-079",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "OVERLOAD",
+    "provider": "azure",
+    "service": "Azure Portal"
+  },
+  {
+    "id": "p2-azure-080",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Network Infrastructure"
+  },
+  {
+    "id": "p2-azure-081",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "azure",
+    "service": "Azure Connectivity"
+  },
+  {
+    "id": "p2-azure-082",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "azure",
+    "service": "Azure Speech Service"
+  },
+  {
+    "id": "p2-gcp-083",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "gcp",
+    "service": "Google Cloud Infrastructure Components"
+  },
+  {
+    "id": "p2-gcp-084",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "gcp",
+    "service": "Google Cloud Infrastructure Components"
+  },
+  {
+    "id": "p2-gcp-085",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "gcp",
+    "service": "Operations"
+  },
+  {
+    "id": "p2-gcp-086",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "gcp",
+    "service": "Multiple Products"
+  },
+  {
+    "id": "p2-gcp-087",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "OVERLOAD",
+    "provider": "gcp",
+    "service": "Google BigQuery"
+  },
+  {
+    "id": "p2-gcp-088",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "gcp",
+    "service": "Multiple Products"
+  },
+  {
+    "id": "p2-gcp-089",
+    "expected": "Insufficient evidence",
+    "source_rc_category": "MAINTAIN",
+    "provider": "gcp",
+    "service": "Multiple Products"
+  },
+  {
+    "id": "p2-gcp-090",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "gcp",
+    "service": "Google Cloud Pub/Sub"
+  },
+  {
+    "id": "p2-gcp-091",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "gcp",
+    "service": "Multiple Products"
+  },
+  {
+    "id": "p2-gcp-092",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "gcp",
+    "service": "Google Cloud Networking"
+  },
+  {
+    "id": "p2-gcp-093",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "gcp",
+    "service": "Google Cloud infrastructure components"
+  },
+  {
+    "id": "p2-gcp-094",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "gcp",
+    "service": "Google Cloud Networking"
+  },
+  {
+    "id": "p2-gcp-095",
+    "expected": "Deployment regression",
+    "source_rc_category": "CONFIG",
+    "provider": "gcp",
+    "service": "Cloud Memorystore"
+  },
+  {
+    "id": "p2-gcp-096",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "gcp",
+    "service": "Google Compute Engine"
+  },
+  {
+    "id": "p2-gcp-097",
+    "expected": "Dependency or database degradation",
+    "source_rc_category": "EXTERNAL",
+    "provider": "gcp",
+    "service": "Google Cloud Networking"
+  },
+  {
+    "id": "p2-gcp-098",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "gcp",
+    "service": "Google Compute Engine"
+  },
+  {
+    "id": "p2-gcp-099",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "gcp",
+    "service": "Multiple Products"
+  },
+  {
+    "id": "p2-gcp-100",
+    "expected": "Deployment regression",
+    "source_rc_category": "DEPLOY",
+    "provider": "gcp",
+    "service": "Google BigQuery"
+  }
+]
