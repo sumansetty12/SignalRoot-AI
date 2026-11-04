@@ -1,0 +1,17 @@
+{
+  "source_report": "phase2_report_ai.json",
+  "total_cases": 100,
+  "abstention_breakdown": {
+    "validator_rejections": 79,
+    "validator_rejection_reason": "Abstention must not claim supporting cause evidence.",
+    "validator_rejection_interpretation": "Model returned diagnosis=Insufficient evidence but also cited supporting_evidence_ids. Validator rule correctly rejects this contradiction. The model identified signals but could not commit to a label.",
+    "genuine_model_abstentions": 21,
+    "genuine_abstentions_correct": 8,
+    "genuine_abstentions_incorrect": 13,
+    "provider_errors": 0
+  },
+  "key_finding": "79 of 100 abstentions were validator rejections caused by an internal contradiction in model output: the model cited evidence while choosing Insufficient evidence. This is the same failure mode as v0.9.1 on synthetic data, but triggered by a different validator rule. The v0.9.2 calibration fix resolved the synthetic-data version but did not transfer to real incident vocabulary.",
+  "implication_for_paper": "The 0% coverage result does not mean the model saw no relevant signals. It saw signals in 79 cases but could not map them confidently to a diagnosis label. The validator rule is logically correct. The underlying problem is that real incident descriptions use service-specific language that does not map clearly to SignalRoot's three generic labels.",
+  "no_rerun_needed": true,
+  "reasoning": "The saved report contains sufficient information to distinguish validator rejections from genuine abstentions. The explanation field records 'Model output rejected: Abstention must not claim supporting cause evidence.' for all 79 validator-forced cases. A diagnostic rerun would not change the Phase 2B result and is not needed for the paper."
+}
