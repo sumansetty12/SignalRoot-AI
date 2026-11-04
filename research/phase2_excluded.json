@@ -1,0 +1,818 @@
+[
+  {
+    "provider": "azure",
+    "service": "Azure SQL DB and Cosmos DB",
+    "rc_category": "OTHERS",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "azure",
+    "service": "SQL Database and App Service",
+    "rc_category": "OTHERS",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "azure",
+    "service": "Azure Networking",
+    "rc_category": "OTHERS",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "azure",
+    "service": "Virtual Machines",
+    "rc_category": "OTHERS",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "azure",
+    "service": "Azure Resource Manager",
+    "rc_category": "OTHERS",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "azure",
+    "service": "SQL Database",
+    "rc_category": "OTHERS",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "azure",
+    "service": "DNS",
+    "rc_category": "OTHERS",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "azure",
+    "service": "Azure Storage",
+    "rc_category": "UNKNOWN",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "azure",
+    "service": "Azure Networking",
+    "rc_category": "UNKNOWN",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "azure",
+    "service": "Multiple Services",
+    "rc_category": "OTHERS",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "azure",
+    "service": "Virtual Machines",
+    "rc_category": "OTHERS",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "azure",
+    "service": "Azure Portal",
+    "rc_category": "UNKNOWN",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "azure",
+    "service": "Azure Frontdoor",
+    "rc_category": "OTHERS",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google BigQuery",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Infrastructure Components",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Infrastructure Components",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Console",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud SQL",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Compute Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Multiple Products",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Multiple Products",
+    "rc_category": "OTHERS",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Multiple Products",
+    "rc_category": "OTHERS",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Multiple Products",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Operations",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Pub/Sub",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud DNS",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Support",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Operations",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "OTHERS",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Kubernetes Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Support",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Compute Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Storage",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Kubernetes Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Compute Engine",
+    "rc_category": "OTHERS",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud SQL",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud DNS",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Kubernetes Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Cloud Developer Tools",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Kubernetes Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Kubernetes Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Multiple Products",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Composer",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Kubernetes Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google BigQuery",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Container Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Stackdriver",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Stackdriver",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Stackdriver",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Stackdriver",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Stackdriver",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud SQL",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Kubernetes Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Stackdriver",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Kubernetes Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Functions",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Stackdriver",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Compute Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Functions",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Compute Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Storage",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Storage",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Stackdriver",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google App Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Kubernetes Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Stackdriver",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Support",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Support",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Kubernetes Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Storage",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Identity & Security",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Support",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Cloud Developer Tools",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud SQL",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Stackdriver",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Compute Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google BigQuery",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Storage",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Storage",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Storage",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud SQL",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Stackdriver",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Pub/Sub",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Dataflow",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Storage",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Datastore",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Support",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google App Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google BigQuery",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Dataproc",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Functions",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google BigQuery",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Console",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Kubernetes Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Dataflow",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Identity & Security",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Functions",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Infrastructure Components",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Compute Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Dataflow",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Cloud Firestore",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google BigQuery",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Stackdriver",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Dataflow",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google BigQuery",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google BigQuery",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Networking",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Kubernetes Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Cloud Firestore",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Storage",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud SQL",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Kubernetes Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google App Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Kubernetes Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Cloud Functions",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Cloud Memorystore",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Google Kubernetes Engine",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Multiple Products",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  },
+  {
+    "provider": "gcp",
+    "service": "Cloud Memorystore",
+    "rc_category": "",
+    "reason": "unmappable or ambiguous label"
+  }
+]
