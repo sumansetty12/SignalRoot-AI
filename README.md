@@ -1,8 +1,14 @@
 # SignalRoot AI — Cloud Incident Investigation Research Prototype
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24726347.svg)](https://doi.org/10.5281/zenodo.24726347)
+
+**Zenodo research-software archive:** [SignalRoot AI: Evidence-Validated Cloud Incident Investigation Research Prototype (v0.9.3-research)](https://doi.org/10.5281/zenodo.24726347). Citation: Shashikumar, S. (2026). *SignalRoot AI: Evidence-Validated Cloud Incident Investigation Research Prototype* (Version v0.9.3-research) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24726347
+
+**Archival provenance:** Zenodo metadata reports version `v0.9.3-research`; the source revision independently checked for the manual deposit was commit [`4d3be4a`](https://github.com/sumansetty12/SignalRoot-AI/commit/4d3be4a35ab8d8b5804a936debdad114eec0a2bb). A matching GitHub tag/release has not yet been created. The repository source code is Apache-2.0 licensed (see [LICENSE](LICENSE) and [NOTICE](NOTICE)); confirm file-specific rights for any independently archived documents.
+
 SignalRoot AI is an independent experimental tool for read-only cloud incident investigation. It uses Python/FastAPI, selected AWS CloudWatch/EC2/RDS observations, time-window event correlation, SQLite-backed monitoring history, a deterministic diagnosis baseline, and optional LLM investigation.
 
-**Version guide:** The original **v0.9.0 local pilot** is documented below. Later **v0.9.1 and v0.9.2 research evaluations** are covered by [research/README.md](research/README.md) and [research/section4_reproducibility.md](research/section4_reproducibility.md). These are development/evaluation stages, not an independently verified production release. A formally tagged archival release still needs to be created.
+**Version guide:** The original **v0.9.0 local pilot** is documented below. Later **v0.9.1 and v0.9.2 research evaluations** are covered by [research/README.md](research/README.md) and [research/section4_reproducibility.md](research/section4_reproducibility.md). These are development/evaluation stages, not an independently verified production release. A matching GitHub release tag still needs to be created; the manually deposited Zenodo archive is already published.
 
 **Evidence and safety limits:** The synthetic benchmark contains developer-authored scenarios; the public-source evaluation uses author-defined label mappings and partial incident descriptions. Results should not be generalized to production incident accuracy. The system does not execute autonomous remediation.
 
