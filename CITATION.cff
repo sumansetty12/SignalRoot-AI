@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use SignalRoot AI, please cite the archived research software version."
+type: software
+title: "SignalRoot AI: Evidence-Validated Cloud Incident Investigation Research Prototype"
+authors:
+  - family-names: Shashikumar
+    given-names: Suman
+version: "v0.9.3-research"
+date-released: 2026-12-01
+doi: 10.5281/zenodo.24726347
+url: "https://github.com/sumansetty12/SignalRoot-AI"
+repository-code: "https://github.com/sumansetty12/SignalRoot-AI"
+license: Apache-2.0
