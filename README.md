@@ -1,4 +1,13 @@
-# SignalRoot AI v0.9.0 — combined automatic monitoring + pilot UX
+# SignalRoot AI — Cloud Incident Investigation Research Prototype
+
+SignalRoot AI is an independent experimental tool for read-only cloud incident investigation. It uses Python/FastAPI, selected AWS CloudWatch/EC2/RDS observations, time-window event correlation, SQLite-backed monitoring history, a deterministic diagnosis baseline, and optional LLM investigation.
+
+**Version guide:** The original **v0.9.0 local pilot** is documented below. Later **v0.9.1 and v0.9.2 research evaluations** are covered by [research/README.md](research/README.md) and [research/section4_reproducibility.md](research/section4_reproducibility.md). These are development/evaluation stages, not an independently verified production release. A formally tagged archival release still needs to be created.
+
+**Evidence and safety limits:** The synthetic benchmark contains developer-authored scenarios; the public-source evaluation uses author-defined label mappings and partial incident descriptions. Results should not be generalized to production incident accuracy. The system does not execute autonomous remediation.
+
+## Original v0.9.0 local pilot documentation
+
 
 Combines the proposed v0.8.0 and v0.9.0 work into **one local single-account pilot release**. It is **not a finished production SaaS**: no login, multi-tenant boundary, customer onboarding, hosted service, SLA, independent accuracy validation or production incident response support.
 
